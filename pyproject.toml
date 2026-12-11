@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adwaste"
+version = "0.2.0"
+description = "Evidence-cited waste audit for Google Ads / Meta Ads CSV exports — local, no API keys, no account access"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sameer Alam" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["google-ads", "meta-ads", "ppc", "audit", "performance-marketing", "csv"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+]
+
+[project.scripts]
+adwaste = "adwaste.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Crynge/adwaste"
+
+[tool.setuptools.packages.find]
+where = ["src"]

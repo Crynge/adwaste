@@ -1,0 +1,14 @@
+# Example adwaste config. Copy, edit, pass with --config.
+# Every key is optional; defaults are in the README rules reference.
+
+[thresholds]
+zero_conversion_min_spend = 75
+search_term_min_spend = 20
+cpa_outlier_multiplier = 2.0
+monthly_budget = 5000
+
+# Only needed when your headers are renamed or not in English.
+# [columns]
+# campaign = "Kampagne"
+# spend = "Kosten"
+# clicks = "Klicks"
